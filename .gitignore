@@ -1,0 +1,8 @@
+/build/
+/dependencies/
+/freeglut-build/
+/freeglut-src/
+/freeglut-3.8.0/
+/freeglut-release.json
+/freeglut.tar.gz
+/freeglut.zip
